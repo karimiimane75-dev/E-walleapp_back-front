@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord E-Wallet</title>
+  <link rel="stylesheet" href="/E-walletapp_front/src/css/dashboard.css">
+  <link rel="stylesheet" href="/E-walletapp_front/src/css/style.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="/E-walletapp_front/assets/e-Wallet6.gif" alt="Logo E-Wallet">
+      <h2>E-Wallet</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li class="active"><a href="#">Tableau de bord</a></li>
+      <li><a href="#">Transactions</a></li>
+      <li><a href="#">Envoyer</a></li>
+      <li><a href="#">Profil</a></li>
+      <li><a href="index.html">Se déconnecter</a></li>
+    </ul>
+  </aside>
+
+  <!-- Contenu principal -->
+  <main class="main-content">
+  <form class="login-form" id="form">
+          <div class="input-group">
+            <input id="montant"
+              type="number"
+              placeholder="Montant Envoyer"
+              required
+            >
+          </div>
+          <div class="input-group">
+            <input id="numCompte"
+              type="text"
+              placeholder="Num Compte"
+              required
+            >
+          </div>
+          <button  id="btn" type="button" class=" btn btn-primary">Envoyer</button>
+    </form>
+     </main>
+  <script type="module" src="/E-walletapp_front/src/Controller/transferer.js"></script>
+</body>
+</html>

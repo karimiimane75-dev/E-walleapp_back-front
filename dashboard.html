@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord E-Wallet</title>
+  <link rel="stylesheet" href="/E-walletapp_front/src/css/dashboard.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="/E-walletapp_front/assets/e-Wallet6.gif" alt="Logo E-Wallet">
+      <h2>E-Wallet</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li class="active"><a href="#">Tableau de bord</a></li>
+      <li><a href="#">Transactions</a></li>
+      <li><a href="transferer.html">Envoyer</a></li>
+      <li><a href="#">Profil</a></li>
+      <li><a href="index.html">Se déconnecter</a></li>
+    </ul>
+  </aside>
+
+  <!-- Contenu principal -->
+  <main class="main-content">
+    <header class="topbar">
+      <h1 id="welcome_message"> </h1>
+      <span id="date" class="topbar-date"> </span>
+    </header>
+
+    <!-- Cartes du dashboard -->
+    <section class="dashboard-cards">
+      <div class="card balance-card">
+        <h3>Solde total</h3>
+        <h1 id="balance"> </h1>
+        <!-- Actions -->
+  <div class="card-actions">
+    <button id="transferer">
+      <img src="/E-walletapp_front/assets/depot.png" alt="Transférer">
+      Transférer
+    </button>
+
+    <button id="recharger">
+      <img src="/E-walletapp_front/assets/trans.png" alt="Recharger">
+      Recharger
+    </button>
+
+    <button id="payer">
+      <img src="/E-walletapp_front/assets/payer.png" alt="Payer">
+      Payer
+    </button>
+  </div>
+      </div>
+
+      <div class="card stats-card">
+        <h3>Transactions récentes</h3>
+        <form action="">
+            <select name="Type" id="typeTrans">
+               <option value="Tous" id="tous">Tous</option>
+               <option value="Entrer" id="entrer">Entrer</option>
+               <option value="Sortie" id="Sortie">Sortie</option>
+            </select>
+            <input type="text" id="recherche" placeholder="rechercher">
+        </form>
+        <table id ="transactions" class="transactions-table">
+          <thead>
+        <tr>
+         <th>Date</th>
+         <th>Description</th>
+         <th>Type</th>
+         <th>Montant</th>
+      </tr>
+     </thead>
+      <tbody>
+    <!-- Les transactions seront injectées ici -->
+  </tbody>
+        </table>
+      </div>
+    </section>
+    <h3>mode de paiement</h3>
+  <table class="transactions-table">
+    <thead>
+      <tr>
+        <th>id</th>
+        <th>type</th>
+        <th>numero</th>
+        <th>solde</th>
+      </tr>
+      </thead>
+      <tbody  id="mode">
+    <!-- Les cartes ici -->
+     </tbody>
+  </table>
+   <form action="">
+            <select name="Type" id="typeCarte">
+              <option value="">choisir une carte selon le type:</option>
+            </select>
+    </form>
+  </main>
+  
+  <script type="module" src="/E-walletapp_front/src/Controller/Dashboard.js" ></script>
+</body>
+</html>
